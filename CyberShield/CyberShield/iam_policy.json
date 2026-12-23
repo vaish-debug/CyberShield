@@ -1,0 +1,4 @@
+{"Version":"2012-10-17","Statement":[
+{"Effect":"Allow","Action":"s3:PutObject","Resource":"arn:aws:s3:::cybershield-*/*"},
+{"Effect":"Allow","Action":"dynamodb:PutItem","Resource":"arn:aws:dynamodb:*:*:table/CyberShield"},
+{"Effect":"Allow","Action":"sns:Publish","Resource":"arn:aws:sns:*:*:cybershield-alerts"}]}
